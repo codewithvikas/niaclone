@@ -28,6 +28,7 @@ enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 rootProject.name = "NiaClone"
 include(":app")
 include(":core:model")
+include(":core:common")
 
 check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
     """
@@ -35,4 +36,3 @@ check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
         Java Home : [${System.getProperty("java.home")}]
     """.trimIndent()
 }
- 

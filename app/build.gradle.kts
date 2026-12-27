@@ -4,6 +4,7 @@ plugins {
     alias(libs.plugins.niaclone.android.application)
     alias(libs.plugins.niaclone.android.application.compose)
     alias(libs.plugins.niaclone.android.application.flavors)
+    alias(libs.plugins.niaclone.hilt)
 }
 
 android {

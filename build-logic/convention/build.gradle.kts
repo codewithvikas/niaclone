@@ -23,6 +23,7 @@ dependencies {
     compileOnly(libs.android.tools.common)
     compileOnly(libs.kotlin.gradlePlugin)
     compileOnly(libs.compose.gradlePlugin)
+    compileOnly(libs.ksp.gradlePlugin)
 }
 
 tasks {
@@ -57,6 +58,10 @@ gradlePlugin {
         register("jvmLibrary") {
             id = libs.plugins.niaclone.jvm.library.get().pluginId
             implementationClass = "JvmLibraryConventionPlugin"
+        }
+        register("hilt") {
+            id = libs.plugins.niaclone.hilt.get().pluginId
+            implementationClass = "HiltConventionPlugin"
         }
     }
 }
