@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.NiaClone" parent="android:Theme.Material.NoActionBar" />
+</resources>

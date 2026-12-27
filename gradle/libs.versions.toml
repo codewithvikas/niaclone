@@ -1,0 +1,36 @@
+[versions]
+androidDesugarJdkLibs = "2.1.4"
+# AGP and tools should be updated together
+androidGradlePlugin = "9.3.2"
+androidTools = "32.3.2"
+androidxActivity = "1.9.3"
+androidxComposeBom = "2025.09.01"
+androidxCore = "1.15.0"
+kotlin = "2.3.0"
+
+[libraries]
+android-desugarJdkLibs = { group = "com.android.tools", name = "desugar_jdk_libs", version.ref = "androidDesugarJdkLibs" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom-alpha", version.ref = "androidxComposeBom" }
+androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-compose-runtime = { group = "androidx.compose.runtime", name = "runtime" }
+androidx-compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "androidxCore" }
+
+# Dependencies of the included build-logic (added in Exercise 2)
+android-gradlePlugin = { group = "com.android.tools.build", name = "gradle-api", version.ref = "androidGradlePlugin" }
+android-tools-common = { group = "com.android.tools", name = "common", version.ref = "androidTools" }
+compose-gradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
+kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
+android-library = { id = "com.android.library", version.ref = "androidGradlePlugin" }
+compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+niaclone-android-application = { id = "niaclone.android.application" }
+niaclone-android-application-compose = { id = "niaclone.android.application.compose" }
+niaclone-android-application-flavors = { id = "niaclone.android.application.flavors" }
+niaclone-android-library = { id = "niaclone.android.library" }
+niaclone-android-library-compose = { id = "niaclone.android.library.compose" }
