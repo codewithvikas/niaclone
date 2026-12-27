@@ -54,5 +54,9 @@ gradlePlugin {
             id = libs.plugins.niaclone.android.application.flavors.get().pluginId
             implementationClass = "AndroidApplicationFlavorsConventionPlugin"
         }
+        register("jvmLibrary") {
+            id = libs.plugins.niaclone.jvm.library.get().pluginId
+            implementationClass = "JvmLibraryConventionPlugin"
+        }
     }
 }

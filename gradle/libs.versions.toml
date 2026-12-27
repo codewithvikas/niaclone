@@ -6,6 +6,7 @@ androidTools = "32.3.2"
 androidxActivity = "1.9.3"
 androidxComposeBom = "2025.09.01"
 androidxCore = "1.15.0"
+kotlinxDatetime = "0.6.1"
 kotlin = "2.3.0"
 
 [libraries]
@@ -23,14 +24,18 @@ android-gradlePlugin = { group = "com.android.tools.build", name = "gradle-api",
 android-tools-common = { group = "com.android.tools", name = "common", version.ref = "androidTools" }
 compose-gradlePlugin = { module = "org.jetbrains.kotlin:compose-compiler-gradle-plugin", version.ref = "kotlin" }
 kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-plugin", version.ref = "kotlin" }
+kotlin-test = { group = "org.jetbrains.kotlin", name = "kotlin-test", version.ref = "kotlin" }
+kotlinx-datetime = { group = "org.jetbrains.kotlinx", name = "kotlinx-datetime", version.ref = "kotlinxDatetime" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
 android-library = { id = "com.android.library", version.ref = "androidGradlePlugin" }
 compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 
 niaclone-android-application = { id = "niaclone.android.application" }
 niaclone-android-application-compose = { id = "niaclone.android.application.compose" }
 niaclone-android-application-flavors = { id = "niaclone.android.application.flavors" }
 niaclone-android-library = { id = "niaclone.android.library" }
 niaclone-android-library-compose = { id = "niaclone.android.library.compose" }
+niaclone-jvm-library = { id = "niaclone.jvm.library" }
