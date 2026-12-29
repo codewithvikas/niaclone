@@ -29,6 +29,7 @@ rootProject.name = "NiaClone"
 include(":app")
 include(":core:model")
 include(":core:common")
+include(":core:navigation")
 
 check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
     """
