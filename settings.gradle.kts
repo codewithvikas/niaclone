@@ -30,6 +30,7 @@ include(":app")
 include(":core:model")
 include(":core:common")
 include(":core:navigation")
+include(":core:analytics")
 
 check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
     """
