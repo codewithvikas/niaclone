@@ -8,18 +8,19 @@ androidxComposeBom = "2025.09.01"
 androidxCore = "1.15.0"
 androidxNavigation3 = "1.2.0"
 androidxLifecycleViewModelNavigation3 = "2.10.0"
+appcompat = "1.8.0"
+espressoCore = "3.7.0"
 hilt = "2.59"
 junit4 = "4.13.2"
+junit = "1.3.0"
 kotlinxDatetime = "0.6.1"
 kotlin = "2.3.0"
 kotlinxCoroutines = "1.10.1"
 kotlinxSerializationJson = "1.8.0"
 ksp = "2.3.4"
-turbine = "1.2.0"
-junit = "1.3.0"
-espressoCore = "3.7.0"
-appcompat = "1.8.0"
 material = "1.14.0"
+room = "2.8.3"
+turbine = "1.2.0"
 truth = "1.4.4"
 
 
@@ -36,6 +37,9 @@ androidx-lifecycle-viewModel-navigation3 = { group = "androidx.lifecycle", name 
 androidx-navigation3-runtime = { group = "androidx.navigation3", name = "navigation3-runtime", version.ref = "androidxNavigation3" }
 androidx-navigation3-ui = { group = "androidx.navigation3", name = "navigation3-ui", version.ref = "androidxNavigation3" }
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerializationJson" }
+room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 
 # Dependencies of the included build-logic (added in Exercise 2)
 android-gradlePlugin = { group = "com.android.tools.build", name = "gradle-api", version.ref = "androidGradlePlugin" }
@@ -49,6 +53,7 @@ kotlin-gradlePlugin = { group = "org.jetbrains.kotlin", name = "kotlin-gradle-pl
 kotlinx-datetime = { group = "org.jetbrains.kotlinx", name = "kotlinx-datetime", version.ref = "kotlinxDatetime" }
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
 ksp-gradlePlugin = { group = "com.google.devtools.ksp", name = "com.google.devtools.ksp.gradle.plugin", version.ref = "ksp" }
+room-gradlePlugin = { group = "androidx.room", name = "room-gradle-plugin", version.ref = "room" }
 
 #Test Dependencies
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junit" }
@@ -70,6 +75,7 @@ hilt = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
 kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+room = { id = "androidx.room", version.ref = "room" }
 
 niaclone-android-application = { id = "niaclone.android.application" }
 niaclone-android-application-compose = { id = "niaclone.android.application.compose" }
@@ -78,3 +84,4 @@ niaclone-android-library = { id = "niaclone.android.library" }
 niaclone-android-library-compose = { id = "niaclone.android.library.compose" }
 niaclone-jvm-library = { id = "niaclone.jvm.library" }
 niaclone-hilt = { id = "niaclone.hilt" }
+niaclone-android-room = { id = "niaclone.android.room" }
