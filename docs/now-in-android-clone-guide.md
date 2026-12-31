@@ -746,7 +746,8 @@ Room reads a news article **with all its topics** in one atomic `@Transaction` u
 
 ### Exercise 10: `:core:database` — Full-Text Search (FTS4)
 
-**Goal:** Add SQLite FTS4 virtual tables and DAOs so search feels instant even offline.
+**Goal:** Add SQLite FTS4 virtual t
+ables and DAOs so search feels instant even offline.
 
 **Reference files to read first:**
 - `core/database/src/main/kotlin/.../model/TopicFtsEntity.kt`
