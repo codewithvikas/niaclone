@@ -10,8 +10,8 @@ data class NewsResource(
     val title: String,
     val content: String,
     val url: String,
-    val headImageUrl: String,
-    val publishDate: Instant,
+    val headerImageUrl: String,
+    val publishedDate: Instant,
     val type: String,
     val topics: List<Topic>
 )
