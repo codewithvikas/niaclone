@@ -23,8 +23,8 @@ data class UserNewsResource internal constructor(
         title = newsResource.title,
         content = newsResource.content,
         url = newsResource.url,
-        headerImageUrl = newsResource.headImageUrl,
-        publishedDate = newsResource.publishDate,
+        headerImageUrl = newsResource.headerImageUrl,
+        publishedDate = newsResource.publishedDate,
         type = newsResource.type,
         followableTopics = newsResource.topics.map { topic ->
             FollowableTopic(topic = topic, isFollowed = topic.id in userData.followedTopics)
