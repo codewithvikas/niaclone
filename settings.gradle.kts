@@ -32,6 +32,8 @@ include(":core:common")
 include(":core:navigation")
 include(":core:analytics")
 include(":core:database")
+include(":core:datastore-proto")
+include(":core:datastore")
 
 check(JavaVersion.current().isCompatibleWith(JavaVersion.VERSION_17)) {
     """
